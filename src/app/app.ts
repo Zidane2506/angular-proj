@@ -1,16 +1,14 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { Homepage } from "./page/homepage/homepage";
 import { RouterOutlet } from '@angular/router';
+import { Navbar } from "./component/navbar/navbar";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  template: `
-    <h1>Welcome to {{ title() }}!</h1>
-
-    <router-outlet />
-  `,
-  styles: [],
+  standalone: true,
+  imports: [FormsModule, RouterOutlet, Navbar],
+  templateUrl: `app.html`,
+  styleUrls: [`app.css`],
 })
-export class App {
-  protected readonly title = signal('angular-proj');
-}
+export class App {}

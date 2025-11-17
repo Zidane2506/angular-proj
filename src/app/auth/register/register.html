@@ -1,0 +1,11 @@
+<div class="flex items-center justify-center h-screen">
+    <div class="w-[300px] flex-col justify-center">
+        <h2 class="px-3 py-2 bg-green-600 rounded-t-lg text-white font-bold text-2xl">Register</h2>
+        <div class="px-3 py-3 border border-green-600 rounded-b-lg">
+            <input [(ngModel)]="registerData.userName" placeholder="Username" class="input border border-green-600 px-3 py-1 rounded-lg w-full"><br>
+            <input [(ngModel)]="registerData.email" placeholder="Email" class="input border border-green-600 px-3 py-1 rounded-lg w-full mt-2"><br>
+            <input [(ngModel)]="registerData.password" placeholder="Password" type="password" class="input border border-green-600 px-3 py-1 rounded-lg w-full mt-2"><br>
+            <button (click)="register()" class="btn bg-green-600 px-5 py-2 rounded-lg mt-3 text-white hover:bg-green-700 transition duration-400">Register</button>
+        </div>
+    </div>
+</div>

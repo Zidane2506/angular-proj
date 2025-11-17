@@ -1,0 +1,15 @@
+<div class="relative h-screen w-full">
+  <img
+    src="https://i.pinimg.com/1200x/ad/10/79/ad1079e808bfccd0075d47dd975e1957.jpg"
+    alt=""
+    class="absolute inset-0 w-full h-full object-cover z-0"
+  />
+
+  <div class="relative z-10 flex flex-col justify-center items-center h-full text-center text-white px-4">
+    <div class="flex flex-col">
+      <h2 class="text-2xl text-white text-center font-bold">START YOUR BOOK LIST.. NOW!</h2>
+      <a *ngIf="!isLoggedIn" routerLink="/login" class="px-3 py-2 bg-green-600 rounded-xl mt-2">START NOW</a>
+      <a *ngIf="isLoggedIn" routerLink="/dashboard" class="px-3 py-2 bg-green-600 rounded-xl mt-2">START NOW</a>
+    </div>
+  </div>
+</div>

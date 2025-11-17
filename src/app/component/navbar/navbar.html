@@ -1,0 +1,24 @@
+<nav [ngClass]="{
+    'absolute top-0 left-0 w-full bg-transparent text-white': !isDashboard && !isAuthentication,
+    'fixed top-0 left-0 w-screen bg-green-600 text-white shadow-md': isDashboard || isAuthentication
+}"
+ class="px-6 py-3 flex justify-between items-center transition-all duration-300 z-50">
+  <h2 class="text-3xl text-white font-bold">Book.</h2>
+  <div class="flex gap-4">
+    <a routerLink="/" class="nav-link text-white hover:font-bold ease-and-out duration-200">Home</a>
+    <a routerLink="/" class="nav-link text-white hover:font-bold ease-and-out duration-200">About</a>
+    <a routerLink="/" class="nav-link text-white hover:font-bold ease-and-out duration-200">Contact</a>
+  </div>
+
+  <div *ngIf="!isLoggedIn" class="flex gap-4">
+    <a routerLink="/login" class="text-white hover:underline ease-and-out duration-200">Login</a>
+    <a routerLink="/register" class="text-white hover:underline ease-and-out duration-200">Register</a>
+    </div>
+
+  <div *ngIf="isLoggedIn" class="flex items-center gap-4 text-white">
+    <span class="font-semibold">Hi, {{ displayName }}</span>
+    <button (click)="logout()" class="bg-white text-green-600 px-3 py-1 rounded hover:bg-gray-100">
+      Logout
+    </button>
+  </div>
+</nav>
